@@ -5,7 +5,7 @@
 # same T1-*/T2-*/T3-* codes. STATUS.md's "As of" date = this file's `last_run`.
 #
 # Ships EMPTY — the first tracker run populates it. Nothing to seed by hand.
-last_run: 2026-12-31T09:04:57Z
+last_run: 2026-12-31T18:07:46Z
 sources:
   T1-01:
     seen_refs:
@@ -39,7 +39,7 @@ sources:
       - "52023IP0270"
       - "52023PC0360"
       - "52025IP0286"
-    last_seen_at: 2026-12-31T09:04:57Z
+    last_seen_at: 2026-12-31T18:07:46Z
   T1-02:
     seen_refs:
       - "/press-news/consultations"
@@ -81,7 +81,7 @@ sources:
       - "https://eur-lex.europa.eu/legal-content/EN/TXT/PDF/?uri=OJ:L_202691002"
       - "https://www.esma.europa.eu/sites/default/files/2024-07/JC_2024-34_-_Final_report_GL_on_costs_and_losses.pdf"
       - "https://www.esma.europa.eu/sites/default/files/2024-11/JC-GL-2024-36_Guidelines_on_DORA_oversight_cooperation.pdf"
-    last_seen_at: 2026-12-31T09:04:57Z
+    last_seen_at: 2026-12-31T18:07:46Z
   T1-03:
     seen_refs:
       - "/activities/single-rulebook/regulatory-activities/operational-resilience/implementing-technical-standards-establish-templates-register-information"
@@ -95,11 +95,11 @@ sources:
       - "/publications-and-media/press-releases/esas-publish-report-landscape-ict-third-party-providers-eu"
       - "/sites/default/files/2024-12/0133f341-fcf5-48d1-812b-d0a66e2b3e8c/JC%202024%2099_ESAs%20Public%20Statement%20on%20DORA%20application%20%281%29.pdf"
       - "https://tools.eba.europa.eu/interactive-tools/2024/powerbi/dora_visualisation.html"
-    last_seen_at: 2026-12-31T09:04:57Z
+    last_seen_at: 2026-12-31T18:07:46Z
   T1-04:
-    last_seen_hash: "sha256:df4f4e6c48c1cef661803f2ddbebae629696994804d5327d2da2a9b6efbadd78"
+    last_seen_hash: "sha256:ac8e61236bc81c6dd50ce8cb1c1ef7230b96e385d337623302e78d154630efe9"
     count: 19
-    last_seen_at: 2026-12-31T09:04:57Z
+    last_seen_at: 2026-12-31T18:07:46Z
   T1-05:
     seen_refs:
       - "/publications-and-media/press-releases/esas-run-voluntary-dry-run-exercise-prepare-industry-next-stage-dora-implementation"
@@ -135,10 +135,10 @@ sources:
       - "https://www.eba.europa.eu/sites/default/files/2025-01/eee6cdde-536f-448a-8c42-75752f536d75/dpm2_4_0_glossary_20250129.xlsx"
       - "https://www.eba.europa.eu/sites/default/files/2025-02/79996a34-6946-45ef-9d72-ee077cd7f85e/DORA%20Sample%20Responses-referencedate-2025-03-31.zip"
       - "https://www.eba.europa.eu/sites/default/files/2025-03/729fe4f5-bbcc-495d-b520-8ad5cbeeead0/taxo_package_4.0_errata5.zip"
-    last_seen_at: 2026-12-31T09:04:57Z
+    last_seen_at: 2026-12-31T18:07:46Z
   T1-06:
-    last_seen_hash: "sha256:13828a1edf95d14169a6ae947b4dec8bebf2daddcb1c14741ce892bd75ff3ad4"
-    last_seen_at: 2026-12-31T09:04:57Z
+    last_seen_hash: "sha256:5510ee92567a4b8e5b8faf5ed3ad4589faa47d2d97e580741f75d0f144e67021"
+    last_seen_at: 2026-12-31T18:07:46Z
   T1-07:
     seen_refs:
       - "/sites/default/files/2025-05/BoA_alternate_Haentjens_-_bio.pdf"
@@ -175,22 +175,22 @@ sources:
       - "/sites/default/files/marta_beros-bozina_bio.pdf"
       - "/sites/default/files/rudiger_veil_bio.pdf"
       - "https://eba.europa.eu/sites/default/documents/files/document_library/875199/Michele%20Siri.pdf"
-    last_seen_at: 2026-12-31T09:04:57Z
+    last_seen_at: 2026-12-31T18:07:46Z
   T1-08:
-    last_seen_hash: "sha256:81e75684facc39e642c9bece07a41fb2e58d7cfafaba2fb588b4263dd9291e24"
-    last_seen_at: 2026-12-31T09:04:57Z
+    last_seen_hash: "sha256:60ea640359f36a7aba5baf9343a378cd4fec2085284b389cbd9bb98a6016ad05"
+    last_seen_at: 2026-12-31T18:07:46Z
   T1-09:
-    last_seen_hash: "sha256:60e1b03b22b7dc78ac6eacb49f745352fcb35f07fb4a697a190a533aa854d62a"
-    last_seen_at: 2026-12-31T09:04:57Z
+    last_seen_hash: "sha256:1d9985b58114fbd70177fa4b710bc11b6e8289e27f93533b2f746f6ae0c18607"
+    last_seen_at: 2026-12-31T18:07:46Z
   T1-10:
-    last_seen_hash: "sha256:13217b2aee2df7d7e09c3183e26ddd4101bd3ef074ce7cbcc69fab51cee92f53"
-    last_seen_at: 2026-12-31T09:04:57Z
+    last_seen_hash: "sha256:2819eb5a056d33071323524d14ce3d63b4f8ae823266b15e5fa7a68ea91a26cd"
+    last_seen_at: 2026-12-31T18:07:46Z
   T1-11:
     last_seen_hash: "sha256:6d2b3048983ff5728fabf69d224786959f2c07ee59a9580049392e9b0a6c6b27"
-    last_seen_at: 2026-12-31T09:04:57Z
+    last_seen_at: 2026-12-31T18:07:46Z
   T1-12:
     last_seen_hash: "sha256:63298ee1d16add855cadd95e1d53fdf9e3f174228bd6c3c30a688dedc97abe89"
-    last_seen_at: 2026-12-31T09:04:57Z
+    last_seen_at: 2026-12-31T18:07:46Z
   T1-13:
     seen_refs:
       - "https://www.dnb.nl/algemeen-nieuws/"
@@ -219,7 +219,7 @@ sources:
       - "https://www.dnb.nl/nieuws-voor-de-sector/toezicht-2026/q4/dora-uitvraag-dora-informatieregister-1ste-kwartaal-2027/"
       - "https://www.dnb.nl/nieuws-voor-de-sector/toezicht-2026/q4/pensioensector-moet-digitale-operationele-weerbaarheid-verder-versterken/"
       - "https://www.dnb.nl/nieuws-voor-de-sector/toezicht-2026/q4/verzekeringssector-moet-digitale-operationele-weerbaarheid-verder-versterken/"
-    last_seen_at: 2026-12-31T09:04:57Z
+    last_seen_at: 2026-12-31T18:07:46Z
   T1-14:
     seen_refs:
       - "https://www.afm.nl/nl-nl/sector/actueel/2022/december/kwetsbaarheid-kapitaalmarkt-cyberrisico"
@@ -241,7 +241,7 @@ sources:
       - "https://www.afm.nl/~/profmedia/files/rapporten/2024/dora-update-4-nl.pdf"
       - "https://www.afm.nl/~/profmedia/files/rapporten/2024/dora-update-5-nl.pdf"
       - "https://www.afm.nl/~/profmedia/files/rapporten/2024/update-dora-3-nl.pdf"
-    last_seen_at: 2026-12-31T09:04:57Z
+    last_seen_at: 2026-12-31T18:07:46Z
   T1-15:
     seen_refs:
       - "ag-ek-2024-06-07"
@@ -374,20 +374,20 @@ sources:
       - "stcrt-2025-19095"
       - "stcrt-2025-2727"
       - "stcrt-2026-24023"
-    last_seen_at: 2026-12-31T09:04:57Z
+    last_seen_at: 2026-12-31T18:07:46Z
   T2-01:
     seen_refs: []
-    last_seen_at: 2026-12-31T09:04:57Z
+    last_seen_at: 2026-12-31T18:07:46Z
   T2-02:
-    last_seen_hash: "sha256:3f6a3d1f00195e5fed8d61605d461401b3143c135f5e5be82ae315fd67f27830"
-    last_seen_at: 2026-12-31T09:04:57Z
+    last_seen_hash: "sha256:b27e8751b3e138ec740ca5c822bd68c51f81a858c8880b4038901fbf0620c15c"
+    last_seen_at: 2026-12-31T18:07:46Z
   T2-03:
     seen_refs:
       - "/esmas-activities/digital-finance-and-innovation/digital-operational-resilience-act-dora"
       - "/press-news/esma-news/eba-eiopa-and-esma-designate-19-ict-third-party-providers-critical-based-their"
       - "/sites/default/files/2025-01/JC_2024_93_Mandate_Oversight_Forum.pdf"
       - "/sites/default/files/library/jc_2022_32_jcsc_dor_mandate_-_jun_2022.pdf"
-    last_seen_at: 2026-12-31T09:04:57Z
+    last_seen_at: 2026-12-31T18:07:46Z
   T2-04:
     seen_refs: []
-    last_seen_at: 2026-12-31T09:04:57Z
+    last_seen_at: 2026-12-31T18:07:46Z
