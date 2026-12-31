@@ -1,6 +1,6 @@
 # Oversight of critical ICT providers (Articles 31 to 44)
 
-**Tracked because:** for the first time EU supervisors oversee technology companies directly, and the first legal challenge has just failed.
+**Tracked because:** for the first time EU supervisors oversee technology companies directly, and a legal challenge to it has just failed.
 
 ## Where it stands
 
