@@ -44,8 +44,9 @@ If no URL/path is given, ask for one (or the document metadata) and stop.
    - If the source is a PDF whose text won't extract via WebFetch, download it and **Read the PDF
      directly** to confirm the substance before summarising (don't rely on the landing-page blurb).
    - Apply the **scope rule** from [`tracker.yaml`](../../../tracker.yaml): in-scope only if it concerns
-     this repo's file (`file_id`), not a `keep_apart` sibling. (For 2025/0360 the easy confusion is the
-     AI-Act file 2025/0359; for foreign-language sources check the file number, not just the topic.)
+     this repo's file (`file_id`), not a `keep_apart` sibling. (For DORA the easy confusions are
+     NIS2 and the Dutch Cyberbeveiligingswet, the digital omnibus, file 2025/0360, of which only Article 8 counts, and the
+     market integration package, file 2025/0383; the Dutch DORA act was Kamerstuk 36482; for foreign-language sources check the file number, not just the topic.)
 
 2. **Pick the source folder by `body`** and commit the file there with the repo's filename
    convention `<ID>_<slug>_<ISO-date>.<ext>` (download with `curl -sL -A "Mozilla/5.0" <url> -o <path>`;
@@ -53,10 +54,12 @@ If no URL/path is given, ask for one (or the document metadata) and stop.
 
    | `body` | folder | example filename |
    |---|---|---|
-   | Commission | `sources/commission/` | `COM-2025-837_proposal_2025-11-19.docx` |
-   | Council (ST / WK / CM) | `sources/council/` | `ST-9547-2026_council-presidency-compromise_2026-05-21.pdf` |
+   | Commission | `sources/commission/` | `LTR-2026-01-09_review-art58-3_2026-01-09.pdf` |
+   | Level 2 act (OJ), corrigenda | `sources/implementation/` | `DR-2025-532_subcontracting_2025-03-24.pdf` |
+   | EBA / EIOPA / ESMA, Board of Appeal | `sources/esa/` | `JC-2026-16_major-incidents-2025_2026-06-03.pdf` |
+   | Council (ST / WK / CM) | `sources/council/` | `ST-10094-2026_cover-note-proposal_2026-06-03.pdf` |
    | Parliament | `sources/parliament/` | `<CMTE>-PA-<number>_draft-opinion_<ISO-date>.pdf` (committee operative text — commit it; metadata-only/link if text not retrievable) |
-   | EDPB-EDPS | `sources/edpb-edps/` | `EDPB-EDPS-JO-2-2026_opinion_2026-02-10.pdf` |
+   | Adopted act (OJ), corrigenda | `sources/adopted/` | `REG-2022-2554_dora_2022-12-14.pdf` |
    | ECB / EESC / CoR (advisory) | `sources/advisory/` | `ECB-CON-2026-9_opinion_2026-03-10.pdf` |
    | a Member State (national gov / non-paper) | `sources/member-states/` | `NL-NONPAPER-2026-04-08_non-paper-gdpr-changes_2026-04-08.pdf` |
    | NGO / media / industry | `sources/stakeholders/` | (often link-only) |
@@ -89,10 +92,9 @@ If no URL/path is given, ask for one (or the document metadata) and stop.
 5. **Route the substance** to the right layer:
    - Procedural milestone → add a dated row to `TIMELINE.md` (in date order) and, if it changes the
      picture, update the relevant institution field (or **Next milestones**) in `STATUS.md`.
-   - Advisory body (EDPB-EDPS / ECB / EESC) → write/extend `docs/advisory/<slug>.md` and
-     `docs/institutional-positions.md`.
+   - Advisory body (EDPB-EDPS / ECB / EESC) → update `docs/institutional-positions.md`.
    - **Member-state / national-government position** → add a section to
-     `docs/member-state-positions.md` (its own clearly-attributed block for national non-papers, separate
+     `docs/netherlands.md` (Dutch documents) or `docs/stakeholders.md` (other Member States; its own clearly-attributed block for national non-papers, separate
      from the `WK` delegation stream) and cross-link the relevant `docs/provisions/*.md`. A national-government **position letter** stating a Member State's own stance — a Dutch *Kamerbrief*, a **BNC-fiche**, a **non-paper** — is itself a primary source: commit it here, not merely a URL citation; procedural reportage (debate reports, another institution's reaction/cover letter) stays analysis-layer.
    - Stakeholder → `docs/stakeholders.md` (+ `docs/fault-lines.md` for noyb/EDRi).
    - Before asserting any feature of "the proposal", check `STATUS.md`'s "What changed"
@@ -137,9 +139,9 @@ A national-government non-paper, published on rijksoverheid.nl and sent to the T
   `local_cover` Kamerbrief.
 - Entry appended to `data/documents.yaml`; new `## Member-state positions` section in
   `sources/README.md`.
-- Substance routed to a dedicated **Netherlands** section in `docs/member-state-positions.md`, the
+- (Example from another tracker repo; here Dutch documents go to `docs/netherlands.md`.) Substance routed to the Netherlands page, the
   **Member States** row in `STATUS.md`, a dated `TIMELINE.md` row, and NL cross-links in
-  `docs/provisions/gdpr-art4-personal-data.md` and `gdpr-art33-breach-notification.md`.
+  the matching `docs/provisions/*.md`.
 
 ## Conventions (inherited from the repo)
 - Relative links only inside the repo; deep-link to `extracts/*.md#anchor`, not PDF pages.

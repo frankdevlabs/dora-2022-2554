@@ -1,0 +1,211 @@
+# DORA — competent authorities and penalties (Articles 46–56)
+
+> **Source:** Regulation (EU) 2022/2554 of 14 December 2022, OJ L 333, 27.12.2022, p. 1  
+> **ELI:** <http://data.europa.eu/eli/reg/2022/2554/oj>  
+> **Status:** adopted; in force since 16 January 2023, applies since 17 January 2025. No corrigendum changes the English text; see [the list](REG-2022-2554_corrigenda.md)  
+> **Hosted file:** [REG-2022-2554_dora_2022-12-14.pdf](../../sources/adopted/REG-2022-2554_dora_2022-12-14.pdf)  
+> Footnotes are left out; see the source.  
+
+**Covers:** Articles 46–56 of Regulation (EU) 2022/2554, in full.
+
+**Analysis:** [supervision and penalties](../../docs/provisions/supervision-penalties.md)
+
+---
+
+_CHAPTER VII — Competent authorities_
+
+<a id="article-46"></a>
+
+## Article 46 — Competent authorities
+
+> Without prejudice to the provisions on the Oversight Framework for critical ICT third-party service providers referred to in Chapter V, Section II, of this Regulation, compliance with this Regulation shall be ensured by the following competent authorities in accordance with the powers granted by the respective legal acts:
+>
+> <a id="article-46-a"></a>(a) for credit institutions and for institutions exempted pursuant to Directive 2013/36/EU, the competent authority designated in accordance with Article 4 of that Directive, and for credit institutions classified as significant in accordance with Article 6(4) of Regulation (EU) No 1024/2013, the ECB in accordance with the powers and tasks conferred by that Regulation;
+>
+> <a id="article-46-b"></a>(b) for payment institutions, including payment institutions exempted pursuant to Directive (EU) 2015/2366, electronic money institutions, including those exempted pursuant to Directive 2009/110/EC, and account information service providers as referred to in Article 33(1) of Directive (EU) 2015/2366, the competent authority designated in accordance with Article 22 of Directive (EU) 2015/2366;
+>
+> <a id="article-46-c"></a>(c) for investment firms, the competent authority designated in accordance with Article 4 of Directive (EU) 2019/2034 of the European Parliament and of the Council;
+>
+> <a id="article-46-d"></a>(d) for crypto-asset service providers as authorised under the Regulation on markets in crypto-assets and issuers of asset-referenced tokens, the competent authority designated in accordance with the relevant provision of that Regulation;
+>
+> <a id="article-46-e"></a>(e) for central securities depositories, the competent authority designated in accordance with Article 11 of Regulation (EU) No 909/2014;
+>
+> <a id="article-46-f"></a>(f) for central counterparties, the competent authority designated in accordance with Article 22 of Regulation (EU) No 648/2012;
+>
+> <a id="article-46-g"></a>(g) for trading venues and data reporting service providers, the competent authority designated in accordance with Article 67 of Directive 2014/65/EU, and the competent authority as defined in Article 2(1), point (18), of Regulation (EU) No 600/2014;
+>
+> <a id="article-46-h"></a>(h) for trade repositories, the competent authority designated in accordance with Article 22 of Regulation (EU) No 648/2012;
+>
+> <a id="article-46-i"></a>(i) for managers of alternative investment funds, the competent authority designated in accordance with Article 44 of Directive 2011/61/EU;
+>
+> <a id="article-46-j"></a>(j) for management companies, the competent authority designated in accordance with Article 97 of Directive 2009/65/EC;
+>
+> <a id="article-46-k"></a>(k) for insurance and reinsurance undertakings, the competent authority designated in accordance with Article 30 of Directive 2009/138/EC;
+>
+> <a id="article-46-l"></a>(l) for insurance intermediaries, reinsurance intermediaries and ancillary insurance intermediaries, the competent authority designated in accordance with Article 12 of Directive (EU) 2016/97;
+>
+> <a id="article-46-m"></a>(m) for institutions for occupational retirement provision, the competent authority designated in accordance with Article 47 of Directive (EU) 2016/2341;
+>
+> <a id="article-46-n"></a>(n) for credit rating agencies, the competent authority designated in accordance with Article 21 of Regulation (EC) No 1060/2009;
+>
+> <a id="article-46-o"></a>(o) for administrators of critical benchmarks, the competent authority designated in accordance with Articles 40 and 41 of Regulation (EU) 2016/1011;
+>
+> <a id="article-46-p"></a>(p) for crowdfunding service providers, the competent authority designated in accordance with Article 29 of Regulation (EU) 2020/1503;
+>
+> <a id="article-46-q"></a>(q) for securitisation repositories, the competent authority designated in accordance with Articles 10 and 14(1) of Regulation (EU) 2017/2402.
+
+<a id="article-47"></a>
+
+## Article 47 — Cooperation with structures and authorities established by Directive (EU) 2022/2555
+
+> <a id="article-47-1"></a>1. To foster cooperation and enable supervisory exchanges between the competent authorities designated under this Regulation and the Cooperation Group established by Article 14 of Directive (EU) 2022/2555, the ESAs and the competent authorities may participate in the activities of the Cooperation Group for matters that concern their supervisory activities in relation to financial entities. The ESAs and the competent authorities may request to be invited to participate in the activities of the Cooperation Group for matters in relation to essential or important entities subject to Directive (EU) 2022/2555 that have also been designated as critical ICT third-party service providers pursuant to Article 31 of this Regulation.
+>
+> <a id="article-47-2"></a>2. Where appropriate, competent authorities may consult and share information with the single points of contact and the CSIRTs designated or established in accordance with Directive (EU) 2022/2555.
+>
+> <a id="article-47-3"></a>3. Where appropriate, competent authorities may request any relevant technical advice and assistance from the competent authorities designated or established in accordance with Directive (EU) 2022/2555 and establish cooperation arrangements to allow effective and fast-response coordination mechanisms to be set up.
+>
+> <a id="article-47-4"></a>4. The arrangements referred to in paragraph 3 of this Article may, inter alia, specify the procedures for the coordination of supervisory and oversight activities in relation to essential or important entities subject to Directive (EU) 2022/2555 that have been designated as critical ICT third-party service providers pursuant to Article 31 of this Regulation, including for the conduct, in accordance with national law, of investigations and on-site inspections, as well as for mechanisms for the exchange of information between the competent authorities under this Regulation and the competent authorities designated or established in accordance with that Directive which includes access to information requested by the latter authorities.
+
+<a id="article-48"></a>
+
+## Article 48 — Cooperation between authorities
+
+> <a id="article-48-1"></a>1. Competent authorities shall cooperate closely among themselves and, where applicable, with the Lead Overseer.
+>
+> <a id="article-48-2"></a>2. Competent authorities and the Lead Overseer shall, in a timely manner, mutually exchange all relevant information concerning critical ICT third-party service providers which is necessary for them to carry out their respective duties under this Regulation, in particular in relation to identified risks, approaches and measures taken as part of the Lead Overseer’s oversight tasks.
+
+<a id="article-49"></a>
+
+## Article 49 — Financial cross-sector exercises, communication and cooperation
+
+> <a id="article-49-1"></a>1. The ESAs, through the Joint Committee and in collaboration with competent authorities, resolution authorities as referred to in Article 3 of Directive 2014/59/EU, the ECB, the Single Resolution Board as regards information relating to entities falling under the scope of Regulation (EU) No 806/2014, the ESRB and ENISA, as appropriate, may establish mechanisms to enable the sharing of effective practices across financial sectors to enhance situational awareness and identify common cyber vulnerabilities and risks across sectors.
+>
+> They may develop crisis management and contingency exercises involving cyber-attack scenarios with a view to developing communication channels and gradually enabling an effective coordinated response at Union level in the event of a major cross-border ICT-related incident or related threat having a systemic impact on the Union’s financial sector as a whole.
+>
+> Those exercises may, as appropriate, also test the financial sector’s dependencies on other economic sectors.
+>
+> <a id="article-49-2"></a>2. Competent authorities, ESAs and the ECB shall cooperate closely with each other and exchange information to carry out their duties pursuant to Articles 47 to 54. They shall closely coordinate their supervision in order to identify and remedy breaches of this Regulation, develop and promote best practices, facilitate collaboration, foster consistency of interpretation and provide cross-jurisdictional assessments in the event of any disagreements.
+
+<a id="article-50"></a>
+
+## Article 50 — Administrative penalties and remedial measures
+
+> <a id="article-50-1"></a>1. Competent authorities shall have all supervisory, investigatory and sanctioning powers necessary to fulfil their duties under this Regulation.
+>
+> <a id="article-50-2"></a>2. The powers referred to in paragraph 1 shall include at least the following powers to:
+>
+> (a) have access to any document or data held in any form that the competent authority considers relevant for the performance of its duties and receive or take a copy of it;
+>
+> (b) carry out on-site inspections or investigations, which shall include but shall not be limited to;
+>
+> &emsp;(i) summoning representatives of the financial entities for oral or written explanations on facts or documents relating to the subject matter and purpose of the investigation and to record the answers;
+>
+> &emsp;(ii) interviewing any other natural or legal person who consents to be interviewed for the purpose of collecting information relating to the subject matter of an investigation;
+>
+> (c) require corrective and remedial measures for breaches of the requirements of this Regulation.
+>
+> <a id="article-50-3"></a>3. Without prejudice to the right of Member States to impose criminal penalties in accordance with Article 52, Member States shall lay down rules establishing appropriate administrative penalties and remedial measures for breaches of this Regulation and shall ensure their effective implementation.
+>
+> Those penalties and measures shall be effective, proportionate and dissuasive.
+>
+> <a id="article-50-4"></a>4. Member States shall confer on competent authorities the power to apply at least the following administrative penalties or remedial measures for breaches of this Regulation:
+>
+> (a) issue an order requiring the natural or legal person to cease conduct that is in breach of this Regulation and to desist from a repetition of that conduct;
+>
+> (b) require the temporary or permanent cessation of any practice or conduct that the competent authority considers to be contrary to the provisions of this Regulation and prevent repetition of that practice or conduct;
+>
+> (c) adopt any type of measure, including of pecuniary nature, to ensure that financial entities continue to comply with legal requirements;
+>
+> (d) require, insofar as permitted by national law, existing data traffic records held by a telecommunication operator, where there is a reasonable suspicion of a breach of this Regulation and where such records may be relevant to an investigation into breaches of this Regulation; and
+>
+> (e) issue public notices, including public statements indicating the identity of the natural or legal person and the nature of the breach.
+>
+> <a id="article-50-5"></a>5. Where paragraph 2, point (c), and paragraph 4 apply to legal persons, Member States shall confer on competent authorities the power to apply the administrative penalties and remedial measures, subject to the conditions provided for in national law, to members of the management body, and to other individuals who under national law are responsible for the breach.
+>
+> <a id="article-50-6"></a>6. Member States shall ensure that any decision imposing administrative penalties or remedial measures set out in paragraph 2, point (c), is properly reasoned and is subject to a right of appeal.
+
+<a id="article-51"></a>
+
+## Article 51 — Exercise of the power to impose administrative penalties and remedial measures
+
+> <a id="article-51-1"></a>1. Competent authorities shall exercise the powers to impose administrative penalties and remedial measures referred to in Article 50 in accordance with their national legal frameworks, where appropriate, as follows:
+>
+> (a) directly;
+>
+> (b) in collaboration with other authorities;
+>
+> (c) under their responsibility by delegation to other authorities; or
+>
+> (d) by application to the competent judicial authorities.
+>
+> <a id="article-51-2"></a>2. Competent authorities, when determining the type and level of an administrative penalty or remedial measure to be imposed under Article 50, shall take into account the extent to which the breach is intentional or results from negligence, and all other relevant circumstances, including the following, where appropriate:
+>
+> (a) the materiality, gravity and the duration of the breach;
+>
+> (b) the degree of responsibility of the natural or legal person responsible for the breach;
+>
+> (c) the financial strength of the responsible natural or legal person;
+>
+> (d) the importance of profits gained or losses avoided by the responsible natural or legal person, insofar as they can be determined;
+>
+> (e) the losses for third parties caused by the breach, insofar as they can be determined;
+>
+> (f) the level of cooperation of the responsible natural or legal person with the competent authority, without prejudice to the need to ensure disgorgement of profits gained or losses avoided by that natural or legal person;
+>
+> (g) previous breaches by the responsible natural or legal person.
+
+<a id="article-52"></a>
+
+## Article 52 — Criminal penalties
+
+> <a id="article-52-1"></a>1. Member States may decide not to lay down rules for administrative penalties or remedial measures for breaches that are subject to criminal penalties under their national law.
+>
+> <a id="article-52-2"></a>2. Where Member States have chosen to lay down criminal penalties for breaches of this Regulation, they shall ensure that appropriate measures are in place so that competent authorities have all the necessary powers to liaise with judicial, prosecuting, or criminal justice authorities within their jurisdiction to receive specific information related to criminal investigations or proceedings commenced for breaches of this Regulation, and to provide the same information to other competent authorities, as well as EBA, ESMA or EIOPA to fulfil their obligations to cooperate for the purposes of this Regulation.
+
+<a id="article-53"></a>
+
+## Article 53 — Notification duties
+
+> Member States shall notify the laws, regulations and administrative provisions implementing this Chapter, including any relevant criminal law provisions, to the Commission, ESMA, the EBA and EIOPA by 17 January 2025. Member States shall notify the Commission, ESMA, the EBA and EIOPA without undue delay of any subsequent amendments thereto.
+
+<a id="article-54"></a>
+
+## Article 54 — Publication of administrative penalties
+
+> <a id="article-54-1"></a>1. Competent authorities shall publish on their official websites, without undue delay, any decision imposing an administrative penalty against which there is no appeal after the addressee of the penalty has been notified of that decision.
+>
+> <a id="article-54-2"></a>2. The publication referred to in paragraph 1 shall include information on the type and nature of the breach, the identity of the persons responsible and the penalties imposed.
+>
+> <a id="article-54-3"></a>3. Where the competent authority, following a case-by-case assessment, considers that the publication of the identity, in the case of legal persons, or of the identity and personal data, in the case of natural persons, would be disproportionate, including risks in relation to the protection of personal data, jeopardise the stability of financial markets or the pursuit of an ongoing criminal investigation, or cause, insofar as these can be determined, disproportionate damages to the person involved, it shall adopt one of the following solutions in respect of the decision imposing an administrative penalty:
+>
+> (a) defer its publication until all reasons for non-publication cease to exist;
+>
+> (b) publish it on an anonymous basis, in accordance with national law; or
+>
+> (c) refrain from publishing it, where the options set out in points (a) and (b) are deemed either insufficient to guarantee a lack of any danger for the stability of financial markets, or where such a publication would not be proportionate to the leniency of the imposed penalty.
+>
+> <a id="article-54-4"></a>4. In the case of a decision to publish an administrative penalty on an anonymous basis in accordance with paragraph 3, point (b), the publication of the relevant data may be postponed.
+>
+> <a id="article-54-5"></a>5. Where a competent authority publishes a decision imposing an administrative penalty against which there is an appeal before the relevant judicial authorities, competent authorities shall immediately add on their official website that information and, at later stages, any subsequent related information on the outcome of such appeal. Any judicial decision annulling a decision imposing an administrative penalty shall also be published.
+>
+> <a id="article-54-6"></a>6. Competent authorities shall ensure that any publication referred to in paragraphs 1 to 4 shall remain on their official website only for the period which is necessary to bring forth this Article. This period shall not exceed five years after its publication.
+
+<a id="article-55"></a>
+
+## Article 55 — Professional secrecy
+
+> <a id="article-55-1"></a>1. Any confidential information received, exchanged or transmitted pursuant to this Regulation shall be subject to the conditions of professional secrecy laid down in paragraph 2.
+>
+> <a id="article-55-2"></a>2. The obligation of professional secrecy applies to all persons who work, or who have worked, for the competent authorities pursuant to this Regulation, or for any authority or market undertaking or natural or legal person to whom those competent authorities have delegated their powers, including auditors and experts contracted by them.
+>
+> <a id="article-55-3"></a>3. Information covered by professional secrecy, including the exchange of information among competent authorities under this Regulation and competent authorities designated or established in accordance with Directive (EU) 2022/2555, shall not be disclosed to any other person or authority except by virtue of provisions laid down by Union or national law;
+>
+> <a id="article-55-4"></a>4. All information exchanged between the competent authorities pursuant to this Regulation that concerns business or operational conditions and other economic or personal affairs shall be considered confidential and shall be subject to the requirements of professional secrecy, except where the competent authority states, at the time of communication, that such information may be disclosed or where such disclosure is necessary for legal proceedings.
+
+<a id="article-56"></a>
+
+## Article 56 — Data Protection
+
+> <a id="article-56-1"></a>1. The ESAs and the competent authorities shall be allowed to process personal data only where necessary for the purpose of carrying out their respective obligations and duties pursuant to this Regulation, in particular for investigation, inspection, request for information, communication, publication, evaluation, verification, assessment and drafting of oversight plans. The personal data shall be processed in accordance with Regulation (EU) 2016/679 or Regulation (EU) 2018/1725, whichever is applicable.
+>
+> <a id="article-56-2"></a>2. Except where otherwise provided in other sectoral acts, the personal data referred to in paragraph 1 shall be retained until the discharge of the applicable supervisory duties and in any case for a maximum period of 15 years, except in the event of pending court proceedings requiring further retention of such data.

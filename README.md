@@ -1,19 +1,23 @@
-# <SHORT-NAME> Tracker — File <FILE-ID>
+# Digital Operational Resilience Act (DORA) Tracker — File 2020/0266 (COD)
 
-A personal, open tracker for the EU **<SHORT-NAME>** proposal. Strand: <STRAND>.
+A personal, open tracker for the EU **Digital Operational Resilience Act**, adopted as
+[Regulation (EU) 2022/2554](http://data.europa.eu/eli/reg/2022/2554/oj). It sets rules for the digital resilience of the financial sector:
+ICT risk management, incident reporting, testing, contracts with ICT providers and EU oversight of critical providers.
+The tracker follows how the act is put into practice.
 
-> **Built from the EU legislative-tracker template.** The file this repo follows is set
-> once in [`tracker.yaml`](tracker.yaml); `python3 bootstrap.py` fills the `<PLACEHOLDER>` tokens in
-> this README, `CLAUDE.md` and `STATUS.md`. Some pages still carry **EXAMPLE** content from the
-> reference file `2025/0360 (COD)` — replace it per `SETUP.md`.
+> **Built from the [EU legislative-tracker template](https://github.com/frankdevlabs/eu-legislative-tracker-template).**
+> The file this repo follows is set once in [`tracker.yaml`](tracker.yaml). The act is adopted, so the pages follow the
+> **post-adoption profile** in the [reporting standard](docs/reporting-standard.md): who applies the law, not who negotiated it.
 
-> **Scope.** This repo tracks **one file only: `<FILE-ID>`** — Commission proposal
-> **<PROPOSAL-ID> final** of <PROPOSAL-DATE>.
-> It is **not** `<KEEP-APART-ID>` (<KEEP-APART-NOTE>), which is a separate proposal on a separate
-> track. See [`tracker.yaml`](tracker.yaml) (`file_id` vs `keep_apart`) and `STATUS.md`
-> for why the two are kept apart.
+> **Scope.** This repo tracks **one file only: `2020/0266 (COD)`** — Commission proposal **COM(2020) 595 final** of 2020-09-24, now
+> Regulation (EU) 2022/2554 — its implementation, and changes to it by other acts.
+> It is **not** NIS2 or the Dutch Cyberbeveiligingswet, the Cyber Resilience Act (`2022/0272`), the digital omnibus (`2025/0360`) or the
+> market integration package (`2025/0383`). The Cyber Resilience Act and the digital omnibus have their own trackers.
+> See [`tracker.yaml`](tracker.yaml) (`file_id` vs `keep_apart`).
 
-**Current status (high level):** see the full snapshot in **`STATUS.md`**.
+**Current status (high level):** DORA **applies since 17 January 2025** and all **12 level 2 acts** are final. The European supervisors oversee
+**19 critical ICT providers**; their latest list is of **16 December 2026**. **One pending file would change the text**: the digital omnibus, on
+the route of incident reports. The Commission must review the act by **17 January 2028**. Snapshot: **[`STATUS.md`](STATUS.md)**.
 
 ---
 
@@ -24,25 +28,26 @@ The repo deliberately separates three layers so that links stay stable over time
 | Layer | Folder | What it is | Mutable? |
 |---|---|---|---|
 | **Primary sources** | [`sources/`](sources/) | Register of every official document, with links to authoritative copies | append-only |
-| **Operative-text extracts** | [`extracts/`](extracts/) | Diffable plain-text of the operative articles, for `git diff` across versions — [`commission/`](extracts/commission/) is the Commission base text, [`council/`](extracts/council/) the compromise texts | versioned |
+| **Operative-text extracts** | [`extracts/`](extracts/) | Plain text of the operative articles — [`adopted/`](extracts/adopted/) is the text in force, [`implementation/`](extracts/implementation/) the level 2 acts and the Board of Appeal decision, [`prior-law/`](extracts/prior-law/) the older guidelines and payment rules, [`proposals/`](extracts/proposals/) pending changes, [`transposition-nl/`](extracts/transposition-nl/) the Dutch act and decree | versioned |
 | **Analysis** | [`docs/`](docs/) | The human-readable analysis that links *to* the layers above | living |
 
 ### Navigation
 
-- **`STATUS.md`** — where the file stands right now (one screen).
+- **[`STATUS.md`](STATUS.md)** — where the file stands right now (one screen).
 - **[`TIMELINE.md`](TIMELINE.md)** — full chronology, every entry linked to a source.
 - **[`docs/summary.md`](docs/summary.md)** — the plain-language summary.
-- **[`docs/commission-proposal.md`](docs/commission-proposal.md)** — digest of the Commission proposal's explanatory memorandum.
-- **[`docs/advisory/`](docs/advisory/)** — digests of the advisory-body opinions.
-- **[`docs/institutional-positions.md`](docs/institutional-positions.md)** — Commission vs Council vs Parliament comparison table.
-- **[`docs/member-state-positions.md`](docs/member-state-positions.md)** — what individual Council delegations are saying.
-- **[`docs/fault-lines.md`](docs/fault-lines.md)** — the contested issues likely to dominate trilogue.
-- **[`docs/stakeholders.md`](docs/stakeholders.md)** — NGO / industry / academic positions.
-- **[`docs/provisions/`](docs/provisions/)** — one file per tracked provision.
-- **[`docs/instruments/`](docs/instruments/)** — what changes per amended/repealed instrument (driven by `tracker.yaml` `instruments`).
+- **[`docs/what-changed.md`](docs/what-changed.md)** — the rules before DORA against DORA, and DORA against later changes.
+- **[`docs/pipeline.md`](docs/pipeline.md)** — level 2 acts, guidelines, reports and planned steps, per stage.
+- **[`docs/netherlands.md`](docs/netherlands.md)** — the Dutch act, the supervisors, the yearly register request and fines.
+- **[`docs/provisions/`](docs/provisions/)** — one page per subject.
+- **[`docs/fault-lines.md`](docs/fault-lines.md)** — what is contested now, by whom and why it matters.
+- **[`docs/stakeholders.md`](docs/stakeholders.md)** — positions of pension funds, insurers, banks, exchanges and providers.
+- **[`docs/institutional-positions.md`](docs/institutional-positions.md)** — who implements the act, and how the institutions stand on pending changes.
+- **[`docs/instruments/related-instruments.md`](docs/instruments/related-instruments.md)** — amended and related law.
+- **[`docs/reporting-standard.md`](docs/reporting-standard.md)** — how the status pages are written.
 - **[`sources/README.md`](sources/README.md)** — the document register.
-- **[`extracts/commission/`](extracts/commission/)** — base-text extracts of the Commission proposal (the diff baseline).
-- **[`extracts/council/`](extracts/council/)** — operative-text extracts of the Council compromise texts.
+- **Dutch text of the law** — [DORA explorer](https://dora.mrfrank.dev), a separate project.
+- **Dutch memo** (private; needs access) — [Memo DORA: stand van zaken 31 december 2026](https://claude.ai/artifact/PtX7dt2jgXfvxCfTkrsLB9).
 
 ---
 
@@ -52,34 +57,31 @@ The repo deliberately separates three layers so that links stay stable over time
    paths survive renames, forks and a move to a private mirror.
 2. **Deep-link into extracts, not PDFs.** GitHub's PDF viewer does not support reliable
    `#page=` anchors, so to point at a specific article use the markdown extract's heading anchor,
-   e.g. `extracts/council/ST-<nnnn>-<yyyy>_gdpr-art3-amendments.md#point-8--article-33-breach-notification`.
-3. **Source PDFs are committed in `sources/`.** The Council compromise texts (incl. LIMITE ones)
-   are hosted in this repo for transparency and offline diffing; the register also records the
-   document number, the Council register reference, and any national-parliament record or public
-   mirror so provenance stays traceable. See [`NOTICE`](NOTICE) §2. The markdown extracts in
-   [`extracts/`](extracts/) remain the *linkable* working copies — link `extracts/...md#anchor`,
-   not `sources/...pdf#page`.
+   e.g. `extracts/adopted/REG-2022-2554_third-party-risk-art28-30.md#article-28-3`.
+3. **Source PDFs are committed in `sources/`.** The register also records the authoritative URL of each document. See
+   [`NOTICE`](NOTICE) §2. The markdown extracts in [`extracts/`](extracts/) are the *linkable* working copies — link
+   `extracts/...md#anchor`, not `sources/...pdf#page`.
 
 ## Naming convention for documents
 
 `<INSTITUTIONAL-ID>_<short-description>_<ISO-date>.<ext>` — the stable document number first,
 ISO date last, so chronological sort always works
-(e.g. `ST-9547-2026_council-presidency-compromise_2026-05-21`).
+(e.g. `REG-2022-2554_dora_2022-12-14`).
 
 ## Contributing / adding a document
 
 Open an issue using [`.github/ISSUE_TEMPLATE/new-document.md`](.github/ISSUE_TEMPLATE/new-document.md),
 or run the `register-document` skill: it adds the entry to [`data/documents.yaml`](data/documents.yaml),
-regenerates the register row in [`sources/README.md`](sources/README.md), and (if it is a new compromise
-text) hands transcription to the `transcribe-council-extract` skill for a matching set under
-[`extracts/`](extracts/).
+regenerates the register row in [`sources/README.md`](sources/README.md). A draft or final implementing measure also gets a text
+version; see the [guide](extracts/implementation/_TRANSCRIPTION_GUIDE.md).
 
 ---
 
 ## Reusing this template for another EU file
 
-This repo is a **GitHub template**. To track a different file: *Use this template* → fill
-[`tracker.yaml`](tracker.yaml) → run `python3 bootstrap.py` → follow `SETUP.md`.
+This repo was made from the [EU legislative-tracker template](https://github.com/frankdevlabs/eu-legislative-tracker-template).
+To track a different file: *Use this template* → fill `tracker.yaml` → run `python3 bootstrap.py` →
+follow the template's `SETUP.md`.
 
 ## Disclaimer & licence
 

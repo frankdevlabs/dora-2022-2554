@@ -1,14 +1,10 @@
 # Document register — the SINGLE source of truth for every official document on the file.
 # sources/README.md is its *rendered* table (edit this YAML, then mirror the table; never the table alone).
 #
-# TEMPLATE NOTE: the rows below are EXAMPLE entries from the reference file 2025/0360 (COD),
-# kept to show the schema and every field in use. Replace them with your file's documents
-# (use the `register-document` skill — it appends here and renders sources/README.md).
-#
 # Field reference:
-#   id            stable institutional id (COM-…, ST-…, WK-…, CM-…, OEIL-…, EDPB-EDPS-…, ECB-…, EESC-…)
+#   id            stable institutional id (COM-…, ST-…, WK-…, CM-…, OEIL-…, EESC-…)
 #   title         quoted descriptive title
-#   body          institution: Commission | Council | Parliament | EDPB-EDPS | ECB | EESC | <Member State> | …
+#   body          institution: Commission | Council | Parliament | EESC | CoR | <Member State> | …
 #   date          ISO YYYY-MM-DD
 #   limite        bool — true for Council LIMITE documents
 #   url           authoritative URL (also: celex)
@@ -18,55 +14,409 @@
 #   local / local_cover / local_annex / local_init / local_add1…  committed file path(s)
 #   access        omit = fully public; else cite-only | screenshot-only | not-public |
 #                 public-released | public-via-register | public-via-journalist | public-via-national-parliament
-#   lead_source   credit for a Tier-2/3/external lead that surfaced the doc (name+handle, watchlist
-#                 code, tip URL+date) — set when a register run was triggered by a tip, not a Tier-1 feed
+#   lead_source   (`>-` block, optional) credit the lead that surfaced the document when it reached the
+#                 repo via something other than its own institutional feed (e.g. a T3 Bluesky tip): who/what
+#                 flagged it, the watchlist code, the tip URL + date, one clause on why it counts as the lead
 #   leading_service / mandatory_consultees / notes   prose context (notes is a `>-` block)
 
 documents:
+  - id: REG-2022-2554
+    title: "Regulation (EU) 2022/2554 — Digital Operational Resilience Act"
+    body: Parliament and Council
+    date: 2022-12-14
+    limite: false
+    url: http://data.europa.eu/eli/reg/2022/2554/oj
+    celex: https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:32022R2554
+    local: sources/adopted/REG-2022-2554_dora_2022-12-14.pdf
+    notes: >-
+      OJ L 333, 27 December 2022, p. 1. 64 articles, 106 recitals. In force 16 January 2023, applies from 17 January 2025. Nine corrigenda, none for the English text. Text per subject in extracts/adopted/.
+  - id: DIR-2022-2556
+    title: "Directive (EU) 2022/2556 — changes to eight financial directives"
+    body: Parliament and Council
+    date: 2022-12-14
+    limite: false
+    url: http://data.europa.eu/eli/dir/2022/2556/oj
+    celex: https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:32022L2556
+    local: sources/adopted/DIR-2022-2556_dora-directive_2022-12-14.pdf
+    notes: >-
+      OJ L 333, 27 December 2022, p. 153. Transposition deadline 17 January 2025.
+  - id: DR-2024-1502
+    title: "Delegated Regulation (EU) 2024/1502 — criteria for critical providers"
+    body: Commission
+    date: 2024-02-22
+    limite: false
+    url: http://data.europa.eu/eli/reg_del/2024/1502/oj
+    celex: https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:32024R1502
+    local: sources/implementation/DR-2024-1502_criticality-criteria_2024-02-22.pdf
+  - id: DR-2024-1505
+    title: "Delegated Regulation (EU) 2024/1505 — oversight fees"
+    body: Commission
+    date: 2024-02-22
+    limite: false
+    url: http://data.europa.eu/eli/reg_del/2024/1505/oj
+    celex: https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:32024R1505
+    local: sources/implementation/DR-2024-1505_oversight-fees_2024-02-22.pdf
+  - id: DR-2024-1772
+    title: "Delegated Regulation (EU) 2024/1772 — classification of incidents and threats"
+    body: Commission
+    date: 2024-03-13
+    limite: false
+    url: http://data.europa.eu/eli/reg_del/2024/1772/oj
+    celex: https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:32024R1772
+    local: sources/implementation/DR-2024-1772_incident-classification_2024-03-13.pdf
+  - id: DR-2024-1773
+    title: "Delegated Regulation (EU) 2024/1773 — policy on contracts for critical or important functions"
+    body: Commission
+    date: 2024-03-13
+    limite: false
+    url: http://data.europa.eu/eli/reg_del/2024/1773/oj
+    celex: https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:32024R1773
+    local: sources/implementation/DR-2024-1773_contract-policy_2024-03-13.pdf
+  - id: DR-2024-1774
+    title: "Delegated Regulation (EU) 2024/1774 — ICT risk management and simplified framework"
+    body: Commission
+    date: 2024-03-13
+    limite: false
+    url: http://data.europa.eu/eli/reg_del/2024/1774/oj
+    celex: https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:32024R1774
+    local: sources/implementation/DR-2024-1774_risk-management_2024-03-13.pdf
+  - id: IR-2024-2956
+    title: "Implementing Regulation (EU) 2024/2956 — templates for the register of information"
+    body: Commission
+    date: 2024-11-29
+    limite: false
+    url: http://data.europa.eu/eli/reg_impl/2024/2956/oj
+    celex: https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:32024R2956
+    local: sources/implementation/IR-2024-2956_register-templates_2024-11-29.pdf
+  - id: DR-2025-295
+    title: "Delegated Regulation (EU) 2025/295 — conduct of oversight"
+    body: Commission
+    date: 2024-10-24
+    limite: false
+    url: http://data.europa.eu/eli/reg_del/2025/295/oj
+    celex: https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:32025R0295
+    local: sources/implementation/DR-2025-295_oversight-conduct_2024-10-24.pdf
+  - id: DR-2025-301
+    title: "Delegated Regulation (EU) 2025/301 — content and time limits of incident reports"
+    body: Commission
+    date: 2024-10-23
+    limite: false
+    url: http://data.europa.eu/eli/reg_del/2025/301/oj
+    celex: https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:32025R0301
+    local: sources/implementation/DR-2025-301_incident-reports_2024-10-23.pdf
+  - id: IR-2025-302
+    title: "Implementing Regulation (EU) 2025/302 — forms and procedure for incident reports"
+    body: Commission
+    date: 2024-10-23
+    limite: false
+    url: http://data.europa.eu/eli/reg_impl/2025/302/oj
+    celex: https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:32025R0302
+    local: sources/implementation/IR-2025-302_incident-forms_2024-10-23.pdf
+  - id: DR-2025-420
+    title: "Delegated Regulation (EU) 2025/420 — joint examination teams"
+    body: Commission
+    date: 2024-12-16
+    limite: false
+    url: http://data.europa.eu/eli/reg_del/2025/420/oj
+    celex: https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:32025R0420
+    local: sources/implementation/DR-2025-420_joint-examination-teams_2024-12-16.pdf
+  - id: DR-2025-532
+    title: "Delegated Regulation (EU) 2025/532 — subcontracting"
+    body: Commission
+    date: 2025-03-24
+    limite: false
+    url: http://data.europa.eu/eli/reg_del/2025/532/oj
+    celex: https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:32025R0532
+    local: sources/implementation/DR-2025-532_subcontracting_2025-03-24.pdf
+  - id: DR-2025-1190
+    title: "Delegated Regulation (EU) 2025/1190 — threat-led penetration testing"
+    body: Commission
+    date: 2025-02-13
+    limite: false
+    url: http://data.europa.eu/eli/reg_del/2025/1190/oj
+    celex: https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:32025R1190
+    local: sources/implementation/DR-2025-1190_tlpt_2025-02-13.pdf
+  - id: COR-2025-90420
+    title: "Corrigendum to 2024/1774: cross-reference in Article 22(d)"
+    body: Commission
+    date: 2025-05-15
+    limite: false
+    url: http://data.europa.eu/eli/reg_del/2024/1774/corrigendum/2025-05-15/oj
+    local: sources/implementation/DR-2024-1774_corrigendum_2025-05-15.pdf
+  - id: COR-2025-90725
+    title: "Corrigendum to 2024/2956: codes in the register templates"
+    body: Commission
+    date: 2025-09-19
+    limite: false
+    url: http://data.europa.eu/eli/reg_impl/2024/2956/corrigendum/2025-09-19/oj
+    local: sources/implementation/IR-2024-2956_corrigendum_2025-09-19.pdf
+  - id: COR-2026-91002
+    title: "Corrigendum to 2025/1190: recitals, Articles 1, 2 and 7, Annex VIII"
+    body: Commission
+    date: 2026-11-26
+    limite: false
+    url: http://data.europa.eu/eli/reg_del/2025/1190/corrigendum/2026-11-26/oj
+    local: sources/implementation/DR-2025-1190_corrigendum_2026-11-26.pdf
+  - id: BoA-D-2026-3
+    title: "Joint Board of Appeal: InterXion HeadQuarters v ESAs"
+    body: Joint Board of Appeal
+    date: 2026-11-30
+    limite: false
+    url: https://www.esma.europa.eu/sites/default/files/2026-12/BoA-D-2026-3_Decision_InterXion_HeadQuarters_appeal_DORA.pdf
+    local: sources/esa/BoA-D-2026-3_interxion-v-esas_2026-11-30.pdf
+    notes: >-
+      Appeal dismissed. Published 22 December 2026. Operative part in extracts/implementation/BOA-D-2026-3_interxion.md.
+  - id: CTPP-LIST-2026
+    title: "List of critical ICT third-party service providers, second designation (19 providers)"
+    body: ESAs
+    date: 2026-12-16
+    limite: false
+    url: https://www.eiopa.europa.eu/eba-eiopa-and-esma-designate-19-ict-third-party-providers-critical-based-their-2026-dora-designation-2026-12-16_en
+    notes: >-
+      Web page; no file held.
+  - id: JC-2026-25
+    title: "ESA statement on ICT risks from frontier AI models"
+    body: ESAs
+    date: 2026-07-31
+    limite: false
+    url: https://www.esma.europa.eu/sites/default/files/2026-07/JC_2026_25_ESA_statement_on_frontier_AI_models.pdf
+    local: sources/esa/JC-2026-25_statement-frontier-ai_2026-07-31.pdf
+  - id: DORA-INC-INSTR-2026
+    title: "Operational instructions on DORA incident reporting"
+    body: ESAs
+    date: 2026-09-16
+    limite: false
+    url: https://www.esma.europa.eu/sites/default/files/2026-09/DORA_Incident_reporting_-_Operational_instructions.pdf
+    local: sources/esa/DORA-INC-INSTR_incident-reporting-instructions_2026-09-16.pdf
+    notes: >-
+      Best-efforts text by ESA staff; not a legal interpretation. Updated regularly.
+  - id: JC-2026-21
+    title: "Joint Committee work programme 2027"
+    body: ESAs
+    date: 2026-10-13
+    limite: false
+    url: https://www.eba.europa.eu/sites/default/files/2026-10/2f42beb3-08b1-4329-b0be-ffdfc5665021/Joint%20Committee%20Annual%20Work%20Programme%202027.pdf
+    local: sources/esa/JC-2026-21_work-programme-2027_2026-10-13.pdf
+  - id: JC-2026-16
+    title: "First annual report on major ICT-related incidents (2025)"
+    body: ESAs
+    date: 2026-06-03
+    limite: false
+    url: https://www.esma.europa.eu/sites/default/files/2026-06/JC_2026_16_ESAs_2025_report_on_major_ICT-related_incidents.pdf
+    local: sources/esa/JC-2026-16_major-incidents-2025_2026-06-03.pdf
+  - id: MOU-EU-UK-2026
+    title: "Memorandum of understanding with the UK authorities on oversight"
+    body: ESAs
+    date: 2026-01
+    limite: false
+    url: https://www.esma.europa.eu/sites/default/files/2026-01/MoU_DORA_oversight_ICT_CTPPs__EU-UK.pdf
+    local: sources/esa/MOU-EU-UK_ctpp-oversight_2026-01.pdf
+    notes: >-
+      Published in January 2026.
+  - id: JC-2025-85
+    title: "Report on statutory auditors and DORA (Article 58(3))"
+    body: ESAs
+    date: 2025-12-04
+    limite: false
+    url: https://www.esma.europa.eu/sites/default/files/2025-12/JC-2025-85_Joint_ESAs_Report_in_response_to_the_European_Commission_consultation_pursuant_to_Article_58_3__of_Regulation__EU__20222554__DORA_.pdf
+    local: sources/esa/JC-2025-85_auditors-art58-3_2025-12-04.pdf
+  - id: JC-2025-29
+    title: "Guide on DORA oversight activities"
+    body: ESAs
+    date: 2025-07-15
+    limite: false
+    url: https://www.esma.europa.eu/sites/default/files/2025-07/JC_2025_29__DORA_Guide_on_oversight_activities.pdf
+    local: sources/esa/JC-2025-29_oversight-guide_2025-07-15.pdf
+    notes: >-
+      Not binding.
+  - id: JC-2024-108
+    title: "Report on further centralisation of incident reporting (Article 21)"
+    body: ESAs
+    date: 2025-01-17
+    limite: false
+    url: https://www.esma.europa.eu/sites/default/files/2025-01/JC_2024_108_Report_on_the_feasibility_for_further_Centralisation_of_reporting_of_major_ICT_incidents.pdf
+    local: sources/esa/JC-2024-108_centralisation-incident-reporting_2025-01-17.pdf
+  - id: JC-GL-2024-36
+    title: "Joint guidelines on oversight cooperation (Article 32(7))"
+    body: ESAs
+    date: 2024-11-06
+    limite: false
+    url: https://www.esma.europa.eu/sites/default/files/2024-11/JC-GL-2024-36_Guidelines_on_DORA_oversight_cooperation.pdf
+    local: sources/esa/JC-GL-2024-36_oversight-cooperation_2024-11-06.pdf
+  - id: JC-2024-34
+    title: "Joint guidelines on annual costs and losses (Article 11(11)), final report"
+    body: ESAs
+    date: 2024-07-17
+    limite: false
+    url: https://www.esma.europa.eu/sites/default/files/2024-07/JC_2024-34_-_Final_report_GL_on_costs_and_losses.pdf
+    local: sources/esa/JC-2024-34_costs-and-losses_2024-07-17.pdf
+  - id: EBA-GL-2026-09
+    title: "EBA Guidelines on third-party risk for non-ICT services"
+    body: EBA
+    date: 2026-09-18
+    limite: false
+    url: https://www.eba.europa.eu/sites/default/files/2026-09/dc9ccbb3-79b9-493d-b693-c21adeffbcc9/Final%20report%20on%20GL%20on%20third-party%20risk%20management.pdf
+    local: sources/esa/EBA-GL-2026-09_third-party-risk-non-ict_2026-09-18.pdf
+    notes: >-
+      The application date is still open in the text. Will repeal EBA/GL/2019/02.
+  - id: EBA-GL-2025-02
+    title: "EBA Guidelines amending EBA/GL/2019/04 on ICT risk"
+    body: EBA
+    date: 2025-02-11
+    limite: false
+    url: https://www.eba.europa.eu/sites/default/files/2025-02/23684f95-f669-4852-94a0-dac6c2ae67ad/Final%20report%20on%20amending%20GLs%20on%20ICT%20risk%20and%20security.pdf
+    local: sources/esa/EBA-GL-2025-02_ict-risk-amended_2025-02-11.pdf
+  - id: EBA-GL-2019-04
+    title: "EBA Guidelines on ICT and security risk management"
+    body: EBA
+    date: 2019-11-28
+    limite: false
+    url: https://www.eba.europa.eu/activities/single-rulebook/regulatory-activities/internal-governance/guidelines-ict-and-security-risk-management?version=2019
+    local: sources/adopted/prior-law/EBA-GL-2019-04_ict-security-risk_2019-11-28.pdf
+    notes: >-
+      Paragraphs 1 to 91 deleted by EBA/GL/2025/02.
+  - id: EBA-GL-2019-02
+    title: "EBA Guidelines on outsourcing arrangements"
+    body: EBA
+    date: 2019-02-25
+    limite: false
+    url: https://www.eba.europa.eu/sites/default/files/documents/10180/2551996/38c80601-f5d7-4855-8ba3-702423665479/EBA%20revised%20Guidelines%20on%20outsourcing%20arrangements.pdf
+    local: sources/adopted/prior-law/EBA-GL-2019-02_outsourcing_2019-02-25.pdf
+  - id: DIR-2015-2366
+    title: "Directive (EU) 2015/2366 — PSD2, Articles 95 and 96"
+    body: Parliament and Council
+    date: 2015-11-25
+    limite: false
+    url: http://data.europa.eu/eli/dir/2015/2366/oj
+    celex: https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:32015L2366
+    notes: >-
+      Only Articles 95 and 96 are used; no file held.
+  - id: COM-2020-595
+    title: "Proposal for a regulation on digital operational resilience"
+    body: Commission
+    date: 2020-09-24
+    limite: false
+    url: https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:52020PC0595
+    notes: >-
+      The original proposal. Linked, not held.
+  - id: LTR-2026-01-09
+    title: "Commission letter to Parliament and Council on Article 58(3)"
+    body: Commission
+    date: 2026-01-09
+    limite: false
+    url: https://finance.ec.europa.eu/publications/letter-commission-european-parliament-and-council-review-required-under-article-583-digital_en
+    local: sources/commission/LTR-2026-01-09_review-art58-3_2026-01-09.pdf
+  - id: CEAOB-2025-11-27
+    title: "Response of the audit supervisors (CEAOB) on Article 58(3)"
+    body: CEAOB
+    date: 2025-11-27
+    limite: false
+    url: https://finance.ec.europa.eu/regulation-and-supervision/expert-groups-comitology-and-other-committees/committee-european-auditing-oversight-bodies_en
+    local: sources/commission/CEAOB_response-art58-3_2025-11-27.pdf
+  - id: COM-2026-710
+    title: "Commission work programme 2027, Annexes (withdrawal of FIDA)"
+    body: Commission
+    date: 2026-11-04
+    limite: false
+    url: https://data.consilium.europa.eu/doc/document/ST-15343-2026-ADD-1/en/pdf
+    local: sources/commission/COM-2026-710_cwp-2027-annexes_2026-11-04.pdf
+    notes: >-
+      Council copy ST 15343/26 ADD 1. FIDA is item 5 of Annex III.
   - id: COM-2025-837
-    title: "Digital Omnibus — proposal for a Regulation (digital simplification: GDPR, ePrivacy, P2B, cyber)"
+    title: "Digital omnibus, Article 8 (changes Article 19 DORA)"
     body: Commission
     date: 2025-11-19
     limite: false
-    url: https://eur-lex.europa.eu/procedure/EN/2025_360
-    celex: https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:52025PC0837
-    local: sources/commission/COM-2025-837_proposal_2025-11-19.docx
-    local_annex: sources/commission/COM-2025-837_annex1-correlation-tables_2025-11-19.docx
-    leading_service: "Lead service DG CNECT; political leads EVP Virkkunen and Commissioner McGrath."
-    mandatory_consultees: European Committee of the Regions, European Central Bank, European Economic and Social Committee
+    url: https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:52025PC0837
     notes: >-
-      EXAMPLE row. The proposal this reference repo tracks. Accompanied by SWD(2025) 836; base-text
-      operative extracts in extracts/commission/. Annex I = correlation tables.
-
-  - id: EDPB-EDPS-JO-2-2026
-    title: "EDPB–EDPS Joint Opinion 2/2026 on the Digital Omnibus"
-    body: EDPB-EDPS
-    date: 2026-02-10
-    limite: false
-    url: https://www.edpb.europa.eu/our-work-tools/our-documents/edpbedps-joint-opinion/edpb-edps-joint-opinion-22026-proposal_en
-    local: sources/edpb-edps/EDPB-EDPS-JO-2-2026_opinion_2026-02-10.pdf
-    notes: >-
-      EXAMPLE row (advisory-body opinion). Digest: docs/advisory/edpb-edps-jo-2-2026.md.
-
-  - id: ST-9547-2026
-    title: "Presidency revised compromise text (GDPR, ePrivacy, cookies, P2B, cyber)"
+      File 2025/0360 (COD); only Article 8 is in scope. The full file is in the digital omnibus tracker.
+  - id: ST-14756-2026
+    title: "Digital omnibus, Council negotiating mandate, Article 8"
     body: Council
-    date: 2026-05-21
-    limite: true
-    access: public-via-national-parliament
-    register: https://data.consilium.europa.eu/doc/document/ST-9547-2026-INIT/en/pdf   # 404 until released
-    national_parliament: https://www.parlament.gv.at/gegenstand/XXVIII/EU/73322
-    local: sources/council/ST-9547-2026_council-presidency-compromise_2026-05-21.pdf
-    notes: >-
-      EXAMPLE row (Council LIMITE compromise text). Operative text in extracts/council/ (the shipped
-      example set). Shows the LIMITE provenance fields (register + national_parliament + access).
-
-  - id: OEIL-2025-0360
-    title: "Procedure file 2025/0360(COD) — Simplification of the digital legislative framework"
-    body: Parliament
-    date: 2026-01-19
+    date: 2026-10-21
     limite: false
-    url: https://oeil.europarl.europa.eu/oeil/en/procedure-file?reference=2025/0360(COD)
+    url: https://data.consilium.europa.eu/doc/document/ST-14756-2026-INIT/en/pdf
     notes: >-
-      EXAMPLE row (Parliament procedure file — link-only, no committed file). Joint committee
-      responsible (Rule 59): ITRE + LIBE; opinions JURI + IMCO.
+      Only Article 8. The PDF is held in the digital omnibus tracker.
+  - id: CON-2026-9
+    title: "ECB opinion on the digital omnibus"
+    body: ECB
+    date: 2026-03-10
+    limite: false
+    url: https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:52026AB0009
+  - id: ST-13779-2026
+    title: "Market integration package, Presidency text for a general approach"
+    body: Council
+    date: 2026-10-02
+    limite: false
+    url: https://data.consilium.europa.eu/doc/document/ST-13779-2026-INIT/en/pdf
+    local: sources/commission/ST-13779-2026_misp-council-general-approach_2026-10-02.pdf
+    notes: >-
+      File 2025/0383 (COD); only the passages on DORA supervision.
+  - id: A10-0344-2026
+    title: "Market integration package, report of the ECON committee"
+    body: Parliament
+    date: 2026-12-10
+    limite: false
+    url: https://oeil.europarl.europa.eu/oeil/en/procedure-file?reference=2025/0383(COD)
+    local: sources/commission/A10-0344-2026_misp-ep-report_2026-12-10.pdf
+  - id: COM-2023-360
+    title: "Financial data access (FIDA), Article 35"
+    body: Commission
+    date: 2023-06-28
+    limite: false
+    url: https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:52023PC0360
+    notes: >-
+      File 2023/0205 (COD). Withdrawal announced on 4 November 2026.
+  - id: PE-CONS-73-2026
+    title: "Payment services regulation, final text"
+    body: Parliament and Council
+    date: 2026-12-16
+    limite: false
+    url: https://oeil.europarl.europa.eu/oeil/en/procedure-file?reference=2023/0210(COD)
+    local: sources/commission/PE-CONS-73-2026_payment-services-regulation_2026-12-16.pdf
+    notes: >-
+      Signed 16 December 2026; refers to DORA, does not amend it.
+  - id: STB-2024-379
+    title: "Uitvoeringsbesluit digitale operationele weerbaarheid"
+    body: Netherlands
+    date: 2024-12-03
+    limite: false
+    url: https://zoek.officielebekendmakingen.nl/stb-2024-379.html
+    local: sources/member-states/STB-2024-379_uitvoeringsbesluit-digitale-operationele-weerbaarheid_2024-12-03.pdf
+    notes: >-
+      Decree of 25 November 2024. Annex 35 to the Besluit EU-verordeningen Wft.
+  - id: STB-2024-357
+    title: "Royal decree: entry into force of the implementing act"
+    body: Netherlands
+    date: 2024-11-14
+    limite: false
+    url: https://zoek.officielebekendmakingen.nl/stb-2024-357.html
+    local: sources/member-states/STB-2024-357_inwerkingtreding-implementatiewet_2024-11-14.pdf
+  - id: STB-2024-199
+    title: "Implementatiewet digitale operationele weerbaarheid"
+    body: Netherlands
+    date: 2024-06-28
+    limite: false
+    url: https://zoek.officielebekendmakingen.nl/stb-2024-199.html
+    local: sources/member-states/STB-2024-199_implementatiewet-digitale-operationele-weerbaarheid_2024-06-28.pdf
+    notes: >-
+      Act of 14 June 2024; bill 36482.
+  - id: KST-36482-3
+    title: "Explanatory memorandum to the implementing act"
+    body: Netherlands
+    date: 2023
+    limite: false
+    url: https://zoek.officielebekendmakingen.nl/kst-36482-3.html
+    local: sources/member-states/KST-36482-3_memorie-van-toelichting.pdf
+    notes: >-
+      Bill 36482, no. 3. Printed in 2023, session 2023-2024.
+  - id: AFM-DORA-7
+    title: "AFM DORA-update 7"
+    body: AFM
+    date: 2026-08
+    limite: false
+    url: https://www.afm.nl/~/profmedia/files/publicaties/2026/dora-update-7-nl.pdf
+    local: sources/member-states/AFM_dora-update-7_2026-08.pdf
+    notes: >-
+      August 2026; no day given.

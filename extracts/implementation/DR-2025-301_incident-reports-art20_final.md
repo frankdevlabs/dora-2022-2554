@@ -1,0 +1,200 @@
+# Delegated Regulation (EU) 2025/301 — content and time limits of incident reports
+
+> **Source:** Commission Delegated Regulation (EU) 2025/301 of 23 October 2024, OJ L, 2025/301, 20.2.2025  
+> **ELI:** <http://data.europa.eu/eli/reg_del/2025/301/oj>  
+> **Status:** adopted and in force; based on Article 20 of DORA  
+> **Hosted file:** [DR-2025-301_incident-reports_2024-10-23.pdf](../../sources/implementation/DR-2025-301_incident-reports_2024-10-23.pdf)  
+> Footnotes are left out; see the source.  
+
+**Covers:** 7 articles, 9 recitals, in full.
+
+**Analysis:** [incident reporting](../../docs/provisions/incident-reporting.md)
+
+---
+
+<a id="article-1"></a>
+
+## Article 1 — General information to be provided in initial notifications and intermediate and final reports on major ICT-related incidents
+
+> Financial entities shall include in the initial notification, the intermediate report, and the final report, as referred to in Article 19(4) of Regulation (EU) 2022/2554, the following general information:
+>
+> <a id="article-1-a"></a>(a) the type of submission (initial notification, intermediate report, or final report);
+>
+> <a id="article-1-b"></a>(b) the name of the financial entity, its LEI code, and the type of financial entity, as referred to in Article 2(1) of Regulation (EU) 2022/2554;
+>
+> <a id="article-1-c"></a>(c) the name and identification code of the entity that submits the initial notification, or intermediate or final report, for the financial entity;
+>
+> <a id="article-1-d"></a>(d) where applicable, the names and LEI codes of all financial entities covered in the aggregated initial notification or intermediate or final report;
+>
+> <a id="article-1-e"></a>(e) the contact details of the persons responsible for communicating with the competent authority on the major ICT-related incident;
+>
+> <a id="article-1-f"></a>(f) where applicable, the identification of the parent undertaking of the group to which the financial entity belongs;
+>
+> <a id="article-1-g"></a>(g) where there is monetary impact, the currency the amounts are based on.
+
+<a id="article-2"></a>
+
+## Article 2 — Specific information to be provided in initial notifications
+
+> Initial notifications as referred to in Article 19(4), point (a), of Regulation (EU) 2022/2554 shall contain at least all of the following specific information:
+>
+> <a id="article-2-a"></a>(a) the incident reference code assigned by the financial entity;
+>
+> <a id="article-2-b"></a>(b) the date of detection, time of detection, and classification of the incident pursuant to Article 8 of Commission Delegated Regulation (EU) 2024/1772;
+>
+> <a id="article-2-c"></a>(c) a description of the ICT-related incident;
+>
+> <a id="article-2-d"></a>(d) the criteria, laid down in Articles 1 to 8 of Delegated Regulation (EU) 2024/1772, on the basis of which the financial entity classified the ICT-related incident as major;
+>
+> <a id="article-2-e"></a>(e) the Members States that are impacted by the ICT-related incident;
+>
+> <a id="article-2-f"></a>(f) information on how the ICT-related incident was discovered;
+>
+> <a id="article-2-g"></a>(g) where available, information about the origin of the ICT-related incident;
+>
+> <a id="article-2-h"></a>(h) information about whether the financial entity has activated a business continuity plan;
+>
+> <a id="article-2-i"></a>(i) where applicable, information about the reclassification of the ICT-related incident from major to non-major;
+>
+> <a id="article-2-j"></a>(j) where available, any other relevant information.
+
+<a id="article-3"></a>
+
+## Article 3 — Specific information to be provided in intermediate reports
+
+> Intermediate reports as referred to in Article 19(4), point (b), of Regulation (EU) 2022/2554 shall contain at least all of the following specific information:
+>
+> <a id="article-3-a"></a>(a) where applicable, the incident reference code provided by the competent authority;
+>
+> <a id="article-3-b"></a>(b) the date and time of occurrence of the ICT-related incident;
+>
+> <a id="article-3-c"></a>(c) where applicable, the date and time when the financial entity has recovered its regular activities;
+>
+> <a id="article-3-d"></a>(d) information about how the criteria laid down in Articles 1 to 8 of Delegated Regulation (EU) 2024/1772 have been fulfilled, on the basis of which the financial entity classified the ITC-related incident as major;
+>
+> <a id="article-3-e"></a>(e) the type of ICT-related incident;
+>
+> <a id="article-3-f"></a>(f) where applicable, the threats and techniques used by the threat actor;
+>
+> <a id="article-3-g"></a>(g) affected functional areas and business processes;
+>
+> <a id="article-3-h"></a>(h) affected infrastructure components supporting business processes;
+>
+> <a id="article-3-i"></a>(i) impact on the financial interest of clients;
+>
+> <a id="article-3-j"></a>(j) information about reporting about the ICT-related incident to other authorities;
+>
+> <a id="article-3-k"></a>(k) temporary actions or measures taken or planned to be taken by the financial entity to recover from the ICT-related incident;
+>
+> <a id="article-3-l"></a>(l) where applicable, information on indicators of compromise.
+
+<a id="article-4"></a>
+
+## Article 4 — Article Specific information to be provided in final reports
+
+> Final reports as referred to in Article 19(4), point (c), of Regulation (EU) 2022/2554 shall contain all of the following specific information:
+>
+> <a id="article-4-a"></a>(a) information about the root causes of the ICT-related incident;
+>
+> <a id="article-4-b"></a>(b) dates and times when the ICT-related incident was resolved and the root cause(s) addressed;
+>
+> <a id="article-4-c"></a>(c) information on the resolution of the ICT-related incident;
+>
+> <a id="article-4-d"></a>(d) where applicable, information relevant for resolution authorities;
+>
+> <a id="article-4-e"></a>(e) information about direct and indirect costs and losses stemming from the ICT-related incident and information about financial recoveries;
+>
+> <a id="article-4-f"></a>(f) where applicable, information about recurring ICT-related incidents.
+
+<a id="article-5"></a>
+
+## Article 5 — Time limits for the initial notification, and for the intermediate and final reports
+
+> <a id="article-5-1"></a>1. Financial entities shall submit the initial notification and the intermediate and final reports as referred to in Article 19(4), points (a), (b) and (c), of Regulation (EU) 2022/2554 within the following time limits:
+>
+> (a) for the initial report: as early as possible, but in any case, within four hours from the classification of the ICT-related incident as a major ICT-related incident and no later than 24 hours from the moment the financial entity has become aware of the ICT-related incident;
+>
+> (b) for the intermediate report: at the latest within 72 hours from the submission of the initial notification, even where the status or the handling of the incident have not changed as referred to in Article 19(4), point (b), of Regulation (EU) 2022/2554. Financial entities shall submit an updated intermediate report without undue delay, and in any case when the regular activities have been recovered;
+>
+> (c) for the final report: no later than one month after either the submission of the intermediate report, or, where applicable, after the latest updated intermediate report.
+>
+> <a id="article-5-2"></a>2. Where the financial entity has not classified an ICT-related incident as major within 24 hours from the moment the financial entity has become aware of the ITC-related incident but classifies that ICT-related incident as major at a later stage, the financial entity shall submit the initial notification within four hours from the classification of the ICT-related incident as a major incident.
+>
+> <a id="article-5-3"></a>3. Financial entities that are unable to submit the initial notification, intermediate report, or final report within the time limits set out in paragraph 1, shall inform the competent authority thereof without undue delay, but no later than the respective time limits for the submission of the notification or report, and shall explain the reasons for the delay.
+>
+> <a id="article-5-4"></a>4. Where the time limit for the submission of an initial notification, intermediate report, or a final report falls on a weekend day or a bank holiday in the Member State of the reporting financial entity, the financial entity may submit the initial notification, intermediate or final reports by noon of the next working day.
+>
+> <a id="article-5-5"></a>5. Paragraph 4 shall not apply for the submission of an initial notification or an intermediate report by credit institutions, central counterparties, operators of trading venues, and other financial entities identified as essential or important entities pursuant to Article 3 of Directive (EU) 2022/2555.
+>
+> <a id="article-5-6"></a>6. Competent authorities may decide that paragraph 4 shall not apply for the submission of an initial notification or an intermediate report by financial entities, other than those referred to in paragraph 5, which are significant or have a systemic character for the financial sector at national or Union level. Competent authorities shall notify their decision to the identified financial entities. The decision of the competent authority shall only apply in respect of incidents reported after the date of notification of the decision by the competent authority to the identified financial entities.
+
+<a id="article-6"></a>
+
+## Article 6 — Content of the voluntary notification of significant cyber threats
+
+> The content of the voluntary notification in relation to significant cyber threats as referred to in Article 19(2) of Regulation (EU) 2022/2554 shall cover all of the following:
+>
+> <a id="article-6-a"></a>(a) general information about the notifying financial entity as set out in Article 1;
+>
+> <a id="article-6-b"></a>(b) the date and time of detection of the significant cyber threat and any other relevant timestamps related to the significant cyber threat;
+>
+> <a id="article-6-c"></a>(c) a description of the significant cyber threat;
+>
+> <a id="article-6-d"></a>(d) information about the potential impact of the significant cyber threat on the financial entity, its clients, or financial counterparts;
+>
+> <a id="article-6-e"></a>(e) the classification criteria that would have triggered a major incident report laid down in Articles 1 to 8 of Delegated Regulation (EU) 2024/1772 if the cyber threat had materialised;
+>
+> <a id="article-6-f"></a>(f) information about the status of the significant cyber threat and any changes in the threat activity;
+>
+> <a id="article-6-g"></a>(g) where applicable, a description of the actions taken by the financial entity to prevent the materialisation of the significant cyber threats;
+>
+> <a id="article-6-h"></a>(h) information about any notification of the significant cyber threat to other financial entities or authorities;
+>
+> <a id="article-6-i"></a>(i) where applicable, information on indicators of compromise;
+>
+> <a id="article-6-j"></a>(j) where available, any other relevant information.
+
+<a id="article-7"></a>
+
+## Article 7 — Entry into force
+
+> This Regulation shall enter into force on the twentieth day following that of its publication in the Official Journal of the European Union.
+
+
+## Recitals
+
+<a id="recital-1"></a>
+
+> (1) To ensure the harmonisation and simplication of the notification and reporting requirements for major ICT-related incidents referred to in Article 19(4) of Regulation (EU) 2022/2554, the time limits for reporting major ICT-related incidents should follow a consistent approach for all types of financial entities. For these reasons, the time limits should also, to the greatest extent possible, follow a consistent approach with, and at least be equivalent in effect to, the requirements set out in Directive (EU) 2022/2555 of the European Parliament and of the Council.
+
+<a id="recital-2"></a>
+
+> (2) To avoid imposing an undue reporting burden on financial entities at a time when they are handling the ICT-related incident, the content of the initial notification should be limited to the most significant information. To be able to take proper supervisory action, competent authorities need to receive information about major ICT-related incidents as quickly as possible after the financial entity has classified an ICT-related incident as major. Consequently, the time limit for submitting an initial notification as referred to in Article 19(4), point (a), of Regulation (EU) 2022/2554 should be as short as possible after an ICT-related incident has been classified as major, whilst still allowing for flexibility, especially for service business models that are not particularly time-critical, in case financial entities need more time to handle the ICT-related incident after becoming aware of it.
+
+<a id="recital-3"></a>
+
+> (3) After having received the initial notification, competent authorities should receive more detailed information about the ICT-related incident in the intermediate report and all relevant information in the final report. The information in those reports should enable competent authorities to further assess the ICT-related incident and evaluate supervisory actions they may want to take.
+
+<a id="recital-4"></a>
+
+> (4) The reporting time limits referred to in Article 20, first paragraph, point (a)(ii), of Regulation (EU) 2022/2554 should therefore balance the need for competent authorities to receive the information quickly, with the need to provide financial entities with sufficient time to obtain complete and accurate information.
+
+<a id="recital-5"></a>
+
+> (5) Taking into account the criteria set out in Article 20, first paragraph, point (a), of Regulation (EU) 2022/2554, the reporting timelines should not pose a disproportionate burden to microenterprises and to other financial entities that are not significant. In addition, to avoid a disproportional burden on financial entities, the reporting time limits should take into account weekends and bank holidays.
+
+<a id="recital-6"></a>
+
+> (6) Since significant cyber threats are to be notified on a voluntary basis, the content of such notifications should not impose a burden on financial entities and should be more limited than the information requested for major ICT-related incidents.
+
+<a id="recital-7"></a>
+
+> (7) This Regulation is based on the draft regulatory technical standards submitted to the Commission by the European Supervisory Authorities.
+
+<a id="recital-8"></a>
+
+> (8) The European Supervisory Authorities have conducted open public consultations on the draft regulatory technical standards on which this Regulation is based, analysed the potential related costs and benefits and requested the advice of the Stakeholders Groups established in accordance with Article 37 of Regulations (EU) No 1093/2010, (EU) No 1094/2010 and (EU) No 1095/2010 of the European Parliament and of the Council.
+
+<a id="recital-9"></a>
+
+> (9) The European Data Protection Supervisor was consulted in accordance with Article 42(1) of Regulation (EU) 2018/1725 of the European Parliament and of the Council and delivered a positive opinion on 22 July 2024. Any processing of personal data within the scope of this Regulation should be performed in accordance with the applicable data protection principles and provisions from Regulation (EU) 2018/1725,
